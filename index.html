@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valantina | Exquisite Jewellery</title>
+    <meta name="description"
+        content="Discover Valantina, where timeless elegance meets modern craftsmanship. Explore our exclusive collections of handcrafted jewellery.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Montserrat:wght@300;400;500;600&family=Petit+Formal+Script&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <svg class="loader-logo" viewBox="0 0 100 100">
+                <path d="M50 10 L90 50 L50 90 L10 50 Z" stroke="#d4af37" fill="none" stroke-width="2" />
+                <text x="50" y="55" text-anchor="middle" fill="#d4af37" font-family="Cinzel" font-size="24">V</text>
+            </svg>
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">Valentina</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#bespoke">Bespoke</a></li>
+                <li><a href="#about">Our Story</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="far fa-heart"></i></a>
+                <a href="#"><i class="fas fa-shopping-bag"></i></a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="animate-up">Timeless Elegance</h2>
+            <h1 class="animate-up delay-1">The Essence of <br><span>Luxury</span></h1>
+            <p class="animate-up delay-2">Handcrafted jewellery designed to capture the beauty of your most cherished
+                moments.</p>
+            <a href="#collections" class="btn primary-btn animate-up delay-3">Explore Collections</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll</p>
+        </div>
+    </header>
+
+    <div class="scroll-indicator">
+        <div class="mouse"></div>
+        <p>Scroll</p>
+    </div>
+    </header>
+
+    <!-- Collections Preview -->
+    <section id="collections" class="collections">
+        <div class="section-header">
+            <span class="subtitle">Discover</span>
+            <h2>Our Collections</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="collection-grid">
+            <div class="collection-item large">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb052571?q=80&w=2670&auto=format&fit=crop"
+                        alt="Diamond Necklace">
+                </div>
+                <div class="content">
+                    <h3>Eternal Diamonds</h3>
+                    <a href="#" class="link-btn">View Collection</a>
+                </div>
+            </div>
+            <div class="collection-item">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1602751584552-8ba43d5c38f4?q=80&w=2670&auto=format&fit=crop"
+                        alt="Gold Rings">
+                </div>
+                <div class="content">
+                    <h3>Royal Gold</h3>
+                    <a href="#" class="link-btn">View Collection</a>
+                </div>
+            </div>
+            <div class="collection-item">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=2670&auto=format&fit=crop"
+                        alt="Gemstone Earrings">
+                </div>
+                <div class="content">
+                    <h3>Vivid Gemstones</h3>
+                    <a href="#" class="link-btn">View Collection</a>
+                </div>
+            </div>
+            <div class="collection-item">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?q=80&w=2670&auto=format&fit=crop"
+                        alt="Bridal Set">
+                </div>
+                <div class="content">
+                    <h3>Bridal Series</h3>
+                    <a href="#" class="link-btn">View Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bespoke / Custom Section -->
+    <section id="bespoke" class="bespoke">
+        <div class="bespoke-container">
+            <div class="bespoke-text">
+                <span class="subtitle">Craftsmanship</span>
+                <h2>Bespoke Design</h2>
+                <p>Create a one-of-a-kind masterpiece that tells your unique story. Our master artisans work closely
+                    with you to bring your vision to life, from the initial sketch to the final polish.</p>
+                <a href="#" class="btn secondary-btn">Start Your Journey</a>
+            </div>
+            <div class="bespoke-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1599643478518-17488fbbcd75?q=80&w=2670&auto=format&fit=crop"
+                        alt="Jeweller working">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Slider (Placeholder for now) -->
+    <section class="featured">
+        <div class="section-header">
+            <span class="subtitle">Curated</span>
+            <h2>New Arrivals</h2>
+            <div class="line"></div>
+        </div>
+        <div class="product-carousel">
+            <!-- Products will be injected via JS or simple static blocks here -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1603974372039-adc49044b6bd?q=80&w=2670&auto=format&fit=crop"
+                        alt="Ring">
+                    <div class="overlay">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>Sapphire Halo Ring</h4>
+                    <p>$1,250.00</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1589128771229-607059aa99f9?q=80&w=2670&auto=format&fit=crop"
+                        alt="Necklace">
+                    <div class="overlay">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>Pearl Drop Necklace</h4>
+                    <p>$890.00</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=2670&auto=format&fit=crop"
+                        alt="Bracelet">
+                    <div class="overlay">
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>Gold Link Bracelet</h4>
+                    <p>$2,100.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Join the Inner Circle</h2>
+            <p>Subscribe to receive updates on new collections, exclusive events, and jewellery care tips.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Your Email Address">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Valantina</h3>
+                <p>Exquisite jewellery for those who appreciate the finer things in life.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Bespoke</a></li>
+                    <li><a href="#">Gifts</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Visit Us</h4>
+                <p>123 Luxury Avenue,<br>Paris, France 75001</p>
+                <p>+33 1 23 45 67 89</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Valantina Jewellers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
