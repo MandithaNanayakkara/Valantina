@@ -3,7 +3,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Loader from '../components/Loader';
 import Hero from '../components/Hero';
-import Collections from '../components/Collections';
+import Categories from '../components/Categories';
 import Bespoke from '../components/Bespoke';
 import Featured from '../components/Featured';
 import About from '../components/About';
@@ -38,7 +38,7 @@ const Home = () => {
             });
         }, observerOptions);
 
-        const animatedElements = document.querySelectorAll('.section-header, .collection-item, .bespoke-text, .product-card, .footer-col, .about-text, .about-image');
+        const animatedElements = document.querySelectorAll('.section-header, .collection-item, .bespoke-text, .product-card, .footer-col, .about-text, .about-image, .featured');
         animatedElements.forEach(el => observer.observe(el));
 
         return () => observer.disconnect();
@@ -49,7 +49,7 @@ const Home = () => {
             <Loader />
             <Navbar />
             <Hero />
-            <Collections />
+            <Categories />
             <Bespoke />
             <Featured />
             <About />

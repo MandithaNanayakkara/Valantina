@@ -1,14 +1,15 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 
 const ProductCard = ({ id, name, price, image }) => {
+    const navigate = useNavigate();
     const { addToCart, toggleWishlist, wishlist, setIsProductModalOpen, setSelectedProduct } = useStore();
 
     const isWishlisted = wishlist.some(item => item.id === id);
 
     const handleProductClick = () => {
-        setSelectedProduct({ id, name, price, image });
-        setIsProductModalOpen(true);
+        navigate(`/product/${id}`);
     };
 
     return (

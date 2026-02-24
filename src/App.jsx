@@ -13,6 +13,7 @@ import OrderDetailModal from './components/OrderDetailModal'
 import Account from './pages/Account'
 import Support from './pages/Support'
 import Contact from './pages/Contact'
+import ProductDetail from './pages/ProductDetail'
 
 function App() {
     return (
@@ -28,6 +29,7 @@ function App() {
                 <Route path="/account" element={<Account />} />
                 <Route path="/support" element={<Support />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/product/:id" element={<ProductDetail />} />
             </Routes>
         </Router>
     )
